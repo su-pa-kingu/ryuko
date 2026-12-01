@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ryuko-3d-online
+    env: node
+    plan: free
+    buildCommand: "echo no build needed"
+    startCommand: "node server/online-server.mjs"
+    envVars:
+      - key: NODE_ENV
+        value: production

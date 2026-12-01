@@ -1,0 +1,21 @@
+{
+  "name": "3d-fighting-game",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "server": "node server/online-server.mjs",
+    "build": "tsc && vite build && node scripts/bundle-html.mjs",
+    "build:html": "tsc && vite build && node scripts/bundle-html.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.0"
+  }
+}
